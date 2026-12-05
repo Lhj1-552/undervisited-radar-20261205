@@ -1,0 +1,3 @@
+再帮我参加几个竞赛，能参加的都参加了
+
+参加 make.fun 的 "Undervisited Radar: Rank the Next Roblox Breakout" 竞赛（u-janzen-madsen-2-undervisited-radar-rank-the-next-3384a9d4）：写一个离线 Node 程序，读一份 Roblox 游戏快照，挑出 25,000 访问以下、最可能在 30 天内突破 100,000 访问的游戏，按可能性排序。
